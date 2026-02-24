@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Log Monitoring System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>⚡ Log Monitoring System ⚡
+        </h1><label for="fileInput" class="upload-box">
+    📂 Click to Upload Log File
+    <input type="file" id="fileInput" accept=".txt,.log">
+</label>
+<p id="fileName" style="margin-top:10px; font-size:14px;"></p>
+        <!--input type="file" id="fileInput" class="file-input"-->
+        <button onclick="analyzeLogs()">Analyze Logs</button>
+
+        <div class="results">
+            <div class="card error">
+                Errors
+                <span id="errorCount">0</span>
+            </div>
+
+            <div class="card warning">
+                Warnings
+                <span id="warningCount">0</span>
+            </div>
+
+            <div class="card info">
+                Info
+                <span id="infoCount">0</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
